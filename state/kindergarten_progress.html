@@ -406,7 +406,7 @@
 {
   "meta": {
     "course": "CS5034",
-    "student": "Oleksii",
+    "student": "Student",
     "exam_date": "2026-12-20",
     "exam_format": "3 hours, 3 compulsory questions x 20 marks = 60 marks",
     "blackout_dates": [],
@@ -651,14 +651,14 @@
   <!-- STATE_JSON_END -->
 
   <script>
-    const state = JSON.parse(document.getElementById("state-data").textContent);
-    const meta = state.meta || {};
-    const lectures = state.lectures || [];
-    const terms = state.terms || [];
-
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({
       "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
     }[c]));
+
+    function render(state) {
+      const meta = state.meta || {};
+      const lectures = state.lectures || [];
+      const terms = state.terms || [];
 
     const doneCount = lectures.filter(l => l.status === "done").length;
     const pct = lectures.length ? Math.round((doneCount / lectures.length) * 100) : 0;
@@ -728,9 +728,13 @@
         </div>
       `;
     }).join("");
+    }
+
+    const initialText = document.getElementById("state-data").textContent.trim();
+    render(JSON.parse(initialText));
 
     const emojis = ["⭐", "🌟", "🎈", "🖍️", "🎉"];
-    grid.addEventListener("click", (e) => {
+    document.getElementById("sticker-grid").addEventListener("click", (e) => {
       const card = e.target.closest(".sticker.done");
       if (!card) return;
       for (let i = 0; i < 8; i++) {
@@ -746,6 +750,23 @@
         setTimeout(() => el.remove(), 900);
       }
     });
+
+    if (location.protocol.startsWith("http")) {
+      let lastRaw = "";
+      async function pollState() {
+        try {
+          const res = await fetch("state.json", { cache: "no-store" });
+          if (!res.ok) return;
+          const raw = await res.text();
+          if (raw && raw !== lastRaw) {
+            lastRaw = raw;
+            render(JSON.parse(raw));
+          }
+        } catch (_) {}
+      }
+      pollState();
+      setInterval(pollState, 1500);
+    }
   </script>
 </body>
 </html>
