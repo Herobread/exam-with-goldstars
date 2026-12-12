@@ -7,7 +7,7 @@ Agent harness for tracking exam prep progress.
 ## Quick Start
 1. Drop all the material into `material/`.
 2. Run the **`/index`** skill — builds your schedule, lectures, terms, and past-paper map in `state/state.json`.
-3. To start stufy session, just say **`start`**
+3. To start study session, just say **`start`**
 
 ## Daily Loop
 just send `start` to agent
