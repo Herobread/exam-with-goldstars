@@ -10,7 +10,7 @@ Agent harness for tracking exam prep progress.
 3. To start stufy session, just say **`start`**
 
 ## Daily Loop
-`start` → read lecture → `/lock-in L1` → `/review` next day
+just send `start` to agent
 
 ## Commands & Skills
 | Say                         | What it does                                                                       |
