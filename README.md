@@ -1,3 +1,5 @@
+<img width="1282" height="812" alt="image" src="https://github.com/user-attachments/assets/0da57eba-83e2-42d8-bd46-dcdb371d549d" />
+
 # Exam Study Harness
 
 Drop your course files in `material/`, open your AI agent in this folder, and study until exam day.
