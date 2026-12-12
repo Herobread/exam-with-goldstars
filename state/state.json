@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "course": "CS5034",
+    "student": "Oleksii",
+    "exam_date": "2026-12-20",
+    "exam_format": "3 hours, 3 compulsory questions x 20 marks = 60 marks",
+    "blackout_dates": [],
+    "min_gap_days": 1,
+    "target_clean_days": 2
+  },
+  "milestones": [
+    {
+      "name": "Milestone 1",
+      "target_date": "2026-12-14",
+      "lectures": ["L1", "L2", "L3", "L4"]
+    },
+    {
+      "name": "Milestone 2",
+      "target_date": "2026-12-18",
+      "lectures": ["L5", "L6", "L7", "L8"]
+    }
+  ],
+  "lectures": [
+    {
+      "id": "L1",
+      "title": "Introduction & Core Concepts",
+      "milestone": "Milestone 1",
+      "pdf": "lectures/L1.pdf",
+      "status": "done",
+      "done_date": "2026-12-09",
+      "funny_note": "Baby steps! You opened the syllabus without crying.",
+      "past_papers": ["2025 Q1(a) [4m]"]
+    },
+    {
+      "id": "L2",
+      "title": "Core Mechanism & Trade-offs",
+      "milestone": "Milestone 1",
+      "pdf": "lectures/L2.pdf",
+      "status": "done",
+      "done_date": "2026-12-10",
+      "funny_note": "Brain cells: officially warmed up.",
+      "past_papers": ["2025 Q1(b) [6m]", "2026 Q1(a) [5m]"]
+    },
+    {
+      "id": "L3",
+      "title": "Concurrency & Locking",
+      "milestone": "Milestone 1",
+      "pdf": "lectures/L3.pdf",
+      "status": "done",
+      "done_date": "2026-12-11",
+      "funny_note": "Deadlocks avoided (mostly).",
+      "past_papers": ["2025 Q2(a) [8m]"]
+    },
+    {
+      "id": "L4",
+      "title": "Scheduling & Queues",
+      "milestone": "Milestone 1",
+      "pdf": "lectures/L4.pdf",
+      "status": "done",
+      "done_date": "2026-12-11",
+      "funny_note": "Round-robin nap time champion.",
+      "past_papers": ["2025 Q2(b) [6m]"]
+    },
+    {
+      "id": "L5",
+      "title": "Memory & Caching",
+      "milestone": "Milestone 2",
+      "pdf": "lectures/L5.pdf",
+      "status": "done",
+      "done_date": "2026-12-12",
+      "funny_note": "Cache hit! Instant gold star.",
+      "past_papers": ["2025 Q3(a) [7m]"]
+    },
+    {
+      "id": "L6",
+      "title": "Consistency & Replication",
+      "milestone": "Milestone 2",
+      "pdf": "lectures/L6.pdf",
+      "status": "todo",
+      "due_date": "2026-12-12",
+      "done_date": null,
+      "funny_note": "Eventually consistent, just like my sleep.",
+      "past_papers": ["2025 Q3(b) [8m]"]
+    },
+    {
+      "id": "L7",
+      "title": "Fault Tolerance & Consensus",
+      "milestone": "Milestone 2",
+      "pdf": "lectures/L7.pdf",
+      "status": "todo",
+      "done_date": null,
+      "funny_note": "Rafting down the exam river.",
+      "past_papers": ["2026 Q2(a) [10m]"]
+    },
+    {
+      "id": "L8",
+      "title": "Security & Threat Models",
+      "milestone": "Milestone 2",
+      "pdf": "lectures/L8.pdf",
+      "status": "todo",
+      "done_date": null,
+      "funny_note": "Final boss! Bring extra crayons.",
+      "past_papers": ["2026 Q3(a) [10m]"]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Two-Phase Locking",
+      "lecture": "L3",
+      "importance": "High",
+      "state": "locked_in",
+      "clean_days": 2,
+      "last_recalled": "2026-12-11",
+      "next_due": "2026-12-14",
+      "mistakes": []
+    },
+    {
+      "term": "Deadlock Prevention",
+      "lecture": "L3",
+      "importance": "High",
+      "state": "locked_in",
+      "clean_days": 2,
+      "last_recalled": "2026-12-11",
+      "next_due": "2026-12-14",
+      "mistakes": []
+    },
+    {
+      "term": "Write-Through vs Write-Back",
+      "lecture": "L5",
+      "importance": "High",
+      "state": "locked_in",
+      "clean_days": 2,
+      "last_recalled": "2026-12-12",
+      "next_due": "2026-12-15",
+      "mistakes": []
+    },
+    {
+      "term": "Preemptive Scheduling",
+      "lecture": "L4",
+      "importance": "Medium",
+      "state": "recalled",
+      "clean_days": 1,
+      "last_recalled": "2026-12-11",
+      "next_due": "2026-12-12",
+      "mistakes": []
+    },
+    {
+      "term": "Priority Inversion",
+      "lecture": "L4",
+      "importance": "High",
+      "state": "recalled",
+      "clean_days": 1,
+      "last_recalled": "2026-12-12",
+      "next_due": "2026-12-13",
+      "mistakes": []
+    },
+    {
+      "term": "LRU Eviction",
+      "lecture": "L5",
+      "importance": "Medium",
+      "state": "read",
+      "clean_days": 0,
+      "last_recalled": null,
+      "next_due": "2026-12-12",
+      "mistakes": []
+    },
+    {
+      "term": "Linearizability",
+      "lecture": "L6",
+      "importance": "High",
+      "state": "read",
+      "clean_days": 0,
+      "last_recalled": null,
+      "next_due": "2026-12-13",
+      "mistakes": []
+    },
+    {
+      "term": "Eventual Consistency",
+      "lecture": "L6",
+      "importance": "High",
+      "state": "unknown",
+      "clean_days": 0,
+      "last_recalled": null,
+      "next_due": null,
+      "mistakes": []
+    },
+    {
+      "term": "Raft Leader Election",
+      "lecture": "L7",
+      "importance": "High",
+      "state": "unknown",
+      "clean_days": 0,
+      "last_recalled": null,
+      "next_due": null,
+      "mistakes": []
+    },
+    {
+      "term": "Byzantine Faults",
+      "lecture": "L7",
+      "importance": "Medium",
+      "state": "unknown",
+      "clean_days": 0,
+      "last_recalled": null,
+      "next_due": null,
+      "mistakes": []
+    }
+  ],
+  "past_papers": [
+    {
+      "paper": "2025",
+      "date_done": null,
+      "score": null,
+      "max_score": 60,
+      "notes": ""
+    }
+  ]
+}
